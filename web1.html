@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Mushs</title>
+  <style>
+    * {
+      transition: all 0.3s ease-in-out;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: white;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 1em 0;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 0.5em 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 1em;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #4CAF50;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1576086213369-97a306d36512') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+    }
+    .section {
+      padding: 2em;
+      text-align: center;
+    }
+    .products {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .product {
+      background: #111;
+      margin: 1em;
+      padding: 1em;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+      border-radius: 8px;
+      color: white;
+      transform: scale(1);
+    }
+    .product:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(255,255,255,0.2);
+    }
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .order-btn {
+      background: #4CAF50;
+      color: white;
+      padding: 0.5em 1em;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 1em;
+    }
+    .order-btn:hover {
+      background: #45a049;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1em 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Home Mushs</h1>
+  <p>Fresh & Artificial Mushroom Solutions</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  Welcome to Home Mushs
+</div>
+
+<section id="products" class="section">
+  <h2>Our Mushrooms</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1592928309441-262f4d4a2f90" alt="White Button Mushroom">
+      <h3>White Button Mushroom</h3>
+      <p>Perfect for daily meals. Packed in freshness.</p>
+      <p><strong>Price:</strong> 2,000 RWF</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783" alt="Oyster Mushroom">
+      <h3>Oyster Mushroom</h3>
+      <p>Great taste and rich in nutrients.</p>
+      <p><strong>Price:</strong> 2,500 RWF</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1587049352849-f7667c273c8a" alt="Shiitake Mushroom">
+      <h3>Shiitake Mushroom</h3>
+      <p>Premium quality, ideal for special dishes.</p>
+      <p><strong>Price:</strong> 3,000 RWF</p>
+      <a href="#order" class="order-btn">Order Now</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Home Mushs</h2>
+  <p>We are dedicated to providing high-quality artificial mushrooms straight from our farm. Our goal is to bring affordable, nutritious, and safe mushrooms to every home and restaurant.</p>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p>Phone: +250 780 000 000</p>
+  <p>Email: homemushs@example.com</p>
+  <p><a class="order-btn" href="https://wa.me/250780000000">Order on WhatsApp</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Home Mushs. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
